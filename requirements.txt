@@ -1,0 +1,1 @@
+requirements: なし（torch のみ・ComfyUI 同梱）

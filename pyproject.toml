@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-aicu-utils"
+description = "Small, dependency-free utility nodes used by AICU's ComfyLTS lines and books. Starts with Resize Shortest Side To."
+version = "0.1.0"
+license = {file = "LICENSE"}
+dependencies = []
+keywords = ["comfyui", "aicu", "resize", "utility", "comfylts"]
+
+[project.urls]
+Repository = "https://github.com/aicuai/comfyui-aicu-utils"
+
+[tool.comfy]
+PublisherId = "aki"
+DisplayName = "AICU Utils"
+Icon = "📐"
